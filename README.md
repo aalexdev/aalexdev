@@ -3,7 +3,7 @@
   Hello, I'm Alexandre!         
 </h1>           
                           
-### DevSecOps Developer & AI Engineer                 
+### DevSecOps Developer & AI Engineer                  
              
 ---            
 <h3 align="left"> 
